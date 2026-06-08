@@ -58,3 +58,7 @@ From left to right:
 The script is plain bash. Tweak the colour thresholds, the bar width (currently
 10 segments), or the fields shown by editing `statusline.sh`. Claude Code
 re-runs it on each render, so changes take effect on the next update.
+
+## License
+
+Released under the [MIT License](LICENSE).
