@@ -17,7 +17,7 @@ From left to right:
 - **Model** — the active model's display name (cyan)
 - **Branch** — the current git branch
 - **Context bar** — a 10-segment bar of context-window usage, coloured
-  green < 70% < yellow < 90% < red
+  green below 40%, yellow from 40%, red from 60%
 - **Cost** — the session's running cost in USD
 
 ### Requirements

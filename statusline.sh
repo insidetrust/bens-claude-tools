@@ -12,8 +12,8 @@ FILLED=$((PCT / 10))
 EMPTY=$((10 - FILLED))
 BAR=$(printf '▓%.0s' $(seq 1 $FILLED 2>/dev/null))$(printf '░%.0s' $(seq 1 $EMPTY 2>/dev/null))
 
-if [ "$PCT" -ge 90 ]; then CLR=$RED
-elif [ "$PCT" -ge 70 ]; then CLR=$YELLOW
+if [ "$PCT" -ge 60 ]; then CLR=$RED
+elif [ "$PCT" -ge 40 ]; then CLR=$YELLOW
 else CLR=$GREEN; fi
 
 BRANCH=$(git branch --show-current 2>/dev/null || echo "?")
